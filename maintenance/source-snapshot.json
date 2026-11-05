@@ -9,7 +9,7 @@
   "app_source": "Published Stenox 2.3.7 adds opt-in failed-dictation audio retention and retry from Home; the public changelog is limited to that recovery workflow.",
   "app_build_status": "Published candidate is signed, notarized, stapled, and Gatekeeper/Sparkle verified. Six source-bound Dev flows were accepted for shipping; no fresh 2.3.7 DMG installation or headphone-specific physical test is claimed.",
   "keygen_commit": "335e1dc6794037b8be5f2d562ccaf485d3664a2c",
-  "website_commit": "85317e1d5efd4368d9a613696d8673084ee81ee",
+  "website_commit": "85317e1d5efd4368d9a613696d8673084ee81ee0",
   "release_acceptance": {
     "published": true,
     "public_artifact_hashes_verified": true,
@@ -21,5 +21,5 @@
   "historical_source_snapshot": "source-snapshot-2.0.0.json",
   "source_scope": "Committed release source only; unrelated primary checkout drafts excluded. No licensing backend deployment is implied by this source pin.",
   "website_release_version": "2.3.7",
-  "website_source_scope": "Published 2.3.7 version metadata and retained approved download routes from website source 85317e1d5efd4368d9a613696d8673084ee81ee. Unrelated primary website drafts are excluded."
+  "website_source_scope": "Published 2.3.7 version metadata and retained approved download routes from website source 85317e1d5efd4368d9a613696d8673084ee81ee0. Unrelated primary website drafts are excluded."
 }
