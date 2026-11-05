@@ -1,23 +1,25 @@
 {
-  "reviewed_on": "2026-11-04",
-  "app_source_mode": "main",
+  "reviewed_on": "2026-11-05",
+  "app_source_mode": "published",
   "app_commit": "88a79050aa9a287949fa1837a45720374ab0aae6",
   "app_build_commit": "88a79050aa9a287949fa1837a45720374ab0aae6",
   "release_tooling_commit": "88a79050aa9a287949fa1837a45720374ab0aae6",
   "app_manifest_sha256": "b79dfd842d8994cac015c0ef80840e07b64bfa5b8ca6656278f06c3e2890381a",
   "version": "2.3.7",
-  "app_source": "Prepared Stenox 2.3.7 source adds opt-in failed-dictation audio retention and retry from Home; the public changelog is limited to that recovery workflow.",
-  "app_build_status": "Prepared candidate is signed, notarized, stapled, and Gatekeeper/Sparkle verified. Six source-bound Dev flows were accepted for shipping; no fresh 2.3.7 DMG installation or headphone-specific physical test is claimed.",
+  "app_source": "Published Stenox 2.3.7 adds opt-in failed-dictation audio retention and retry from Home; the public changelog is limited to that recovery workflow.",
+  "app_build_status": "Published candidate is signed, notarized, stapled, and Gatekeeper/Sparkle verified. Six source-bound Dev flows were accepted for shipping; no fresh 2.3.7 DMG installation or headphone-specific physical test is claimed.",
   "keygen_commit": "335e1dc6794037b8be5f2d562ccaf485d3664a2c",
-  "website_commit": "25cce3e3f2db41a43a6eb3a57d5f796e3d61a0f5",
+  "website_commit": "85317e1d5efd4368d9a613696d8673084ee81ee",
   "release_acceptance": {
-    "published": false,
-    "public_artifact_hashes_verified": false,
+    "published": true,
+    "public_artifact_hashes_verified": true,
     "fresh_native_install": false,
-    "evidence": "Prepared 2.3.7 candidate manifest and source are pinned. User accepted six source-bound Dev flows for shipping; no fresh 2.3.7 DMG installation or headphone-specific physical test was performed. Public publication and final feed/hash verification remain pending."
+    "evidence": "Guarded 2.3.7 publication completed successfully through all 15 release phases. User accepted six source-bound Dev flows, with historical continuity retained; no fresh 2.3.7 DMG installation or headphone-specific physical test was performed.",
+    "public_feed_sha256": "7382b813422c74ce106edf559beb1f1643c26cb55bec55fc715a7006b80d4d5c",
+    "website_build_sha256": "c440e0171adb96772bdddebc16b5f26b340b64783965411d320e8309c71a3414"
   },
   "historical_source_snapshot": "source-snapshot-2.0.0.json",
   "source_scope": "Committed release source only; unrelated primary checkout drafts excluded. No licensing backend deployment is implied by this source pin.",
-  "website_release_version": "2.3.6",
-  "website_source_scope": "Published 2.3.6 version metadata and retained approved download routes. 2.3.7 website metadata and publication are outside this docs-input worktree. Unrelated primary website drafts are excluded."
+  "website_release_version": "2.3.7",
+  "website_source_scope": "Published 2.3.7 version metadata and retained approved download routes from website source 85317e1d5efd4368d9a613696d8673084ee81ee. Unrelated primary website drafts are excluded."
 }
