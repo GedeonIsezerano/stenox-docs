@@ -4,16 +4,17 @@
   "app_commit": "88a79050aa9a287949fa1837a45720374ab0aae6",
   "app_build_commit": "88a79050aa9a287949fa1837a45720374ab0aae6",
   "release_tooling_commit": "88a79050aa9a287949fa1837a45720374ab0aae6",
+  "app_manifest_sha256": "b79dfd842d8994cac015c0ef80840e07b64bfa5b8ca6656278f06c3e2890381a",
   "version": "2.3.7",
   "app_source": "Prepared Stenox 2.3.7 source adds opt-in failed-dictation audio retention and retry from Home; the public changelog is limited to that recovery workflow.",
-  "app_build_status": "Source pin recorded. Signing, notarization, artifact hashes, publication and native acceptance remain pending release-owner review.",
+  "app_build_status": "Prepared candidate is signed, notarized, stapled, and Gatekeeper/Sparkle verified. Six source-bound Dev flows were accepted for shipping; no fresh 2.3.7 DMG installation or headphone-specific physical test is claimed.",
   "keygen_commit": "335e1dc6794037b8be5f2d562ccaf485d3664a2c",
   "website_commit": "25cce3e3f2db41a43a6eb3a57d5f796e3d61a0f5",
   "release_acceptance": {
     "published": false,
     "public_artifact_hashes_verified": false,
     "fresh_native_install": false,
-    "evidence": "2.3.7 app source and approved release-note inputs are pinned; publication, artifact verification and native acceptance remain pending."
+    "evidence": "Prepared 2.3.7 candidate manifest and source are pinned. User accepted six source-bound Dev flows for shipping; no fresh 2.3.7 DMG installation or headphone-specific physical test was performed. Public publication and final feed/hash verification remain pending."
   },
   "historical_source_snapshot": "source-snapshot-2.0.0.json",
   "source_scope": "Committed release source only; unrelated primary checkout drafts excluded. No licensing backend deployment is implied by this source pin.",
