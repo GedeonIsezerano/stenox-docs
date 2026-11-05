@@ -3,7 +3,7 @@ title: "Profiles"
 description: "Save speech and cleanup settings for different apps and kinds of work."
 ---
 
-A profile combines a speech provider, model, language, filler-removal setting, and optional Polish configuration. Use separate profiles when your language or writing needs change between apps.
+A profile combines a speech provider, model, language, filler-removal setting, output-format choices, and optional Polish configuration. Use separate profiles when your language or writing needs change between apps.
 
 ## Default and custom profiles
 
@@ -17,10 +17,13 @@ Open **Profiles** to create or edit a profile. Pick a profile manually when you 
 | --- | --- |
 | Speech provider, model, language | How audio becomes text. |
 | Remove filler words | Applies deterministic filler removal independently of AI. |
+| Output format | Optionally lowercase the delivered text or remove its final sentence punctuation without an AI request. |
 | Polish settings | Chooses the provider/model and applicable instructions for an explicit Polish action. |
 | Trigger rules | Match an app bundle ID or a browser window-title keyword in automatic mode. |
 
 Profiles do not make AI cleanup automatic. Stenox delivers dictation first, then you choose **Polish**. Fixed-purpose models such as S1-mini have their own instruction limits.
+
+Output formatting is also deterministic and separate from Polish. A profile can preserve its own lowercase and trailing-punctuation choices when automatic rules select it.
 
 Notetaker follows the active speech selection, including a profile. Its insight provider remains separate. Changing a speech model is guarded while a meeting is using it.
 

@@ -7,6 +7,8 @@ description: "Record and insert speech, then choose whether to polish it."
 
 Complete [installation](/installation), enable microphone and Accessibility permissions, and wait for the selected speech model to be ready. Onboarding automatically prepares the local speech selection; the new-install default is **Parakeet v2 (English)**. Profiles and saved settings can change it.
 
+After permissions are ready, onboarding offers an optional practice dictation. Its result appears only in the setup window; it is not inserted into another app or saved to History.
+
 Start the [seven-day trial or activate your license](/pricing/overview) before starting new work.
 
 <Steps>
@@ -24,6 +26,16 @@ Start the [seven-day trial or activate your license](/pricing/overview) before s
   </Step>
 </Steps>
 
+## Continue while a dictation finishes
+
+You can start another dictation while an earlier one is transcribing or finishing. Stenox accepts up to four dictations at a time and delivers them in the order you recorded them. If the queue is full, wait for one to finish before recording again.
+
+Each dictation keeps the app and window target from its own recording. If that target is no longer safe to use when the result is ready, Stenox copies the text to the clipboard and reports the target change instead of guessing where to insert it.
+
+## Paste the latest dictation again
+
+Use **Paste Last Dictation** from the menu bar or its shortcut to insert the most recently completed dictation without recording it again. The default shortcut is **Option–Shift–V**; change it in [Keyboard shortcuts](/setup/hotkeys). Paste Last is available after a completed result and uses the current app as its target.
+
 ## Background audio
 
 In **Settings → Microphone**, enable **Mute other audio while dictating** to silence playback during recording and restore audio afterward. This setting is off by default. Music and videos continue playing silently while you dictate.
@@ -36,9 +48,19 @@ Open **Text cleanup** and enable **Polish on demand** to choose a local or Gemin
 
 The default local cleanup selection is **Gemma 4 E4B**, with polishing initially off. [Local AI cleanup](/providers/llm/mlx-local) lists the available choices and their limits. Download and prepare a local model before using Polish; the Polish operation does not silently download a missing model or switch to a cloud provider.
 
+## Format without AI
+
+In **Text cleanup**, you can enable **Lowercase output** or **Remove trailing punctuation**. These deterministic options run without an AI request; punctuation cleanup removes a final period, question mark, exclamation mark, or ellipsis while preserving closing quotes and brackets. Profiles can save their own output-format choices.
+
+## Smart spacing
+
+In **Settings → General**, enable **Smart spacing** to add a leading space when you continue existing text in a supported editor. It leaves the result unchanged when the editor does not expose a safe caret position, when text is selected, or when the insertion point is at the start.
+
 ## Review and recover
 
 History retains the original dictation. When Stenox can verify the inserted text, **Undo** can remove a dictation or restore its pre-polish text. If the target or clipboard changed, Stenox may offer the polished text for **Copy** instead of replacing it. Review names, numbers, and important details before using an AI rewrite.
+
+If a dictation fails, enable **Keep failed dictation audio** in **Settings → General** before trying again. Stenox keeps up to five failed captures on this Mac for seven days; each capture can be up to ten minutes. The **Failed dictations** section on Home lets you **Retry** with the original speech selection or **Remove** the saved audio. A retry copies the recovered result to the clipboard rather than inserting it into an unrelated current app.
 
 <Note>
   Dictation and meeting capture cannot run at the same time. End the active meeting before starting a dictation.
