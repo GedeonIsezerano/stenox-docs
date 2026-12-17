@@ -1,6 +1,6 @@
 {
   "reviewed_on": "2026-12-16",
-  "app_source_mode": "candidate",
+  "app_source_mode": "published",
   "app_commit": "2bc277aa98a90af77f9ea9c258093c2cdb0a25cc",
   "app_build_commit": "2bc277aa98a90af77f9ea9c258093c2cdb0a25cc",
   "release_tooling_commit": "2bc277aa98a90af77f9ea9c258093c2cdb0a25cc",
@@ -9,15 +9,15 @@
   "app_source": "Cohere and local Whisper open the file recorder directly when starting Fn dictation.",
   "app_build_status": "The signed installer passed notarization, stapling, Gatekeeper and Sparkle signature verification.",
   "keygen_commit": "335e1dc6794037b8be5f2d562ccaf485d3664a2c",
-  "website_commit": "17c8add0007b2a6becf4692fe164735513f60bf7",
+  "website_commit": "590387364d32334a327f8350bafe30e6386e540c",
   "release_acceptance": {
-    "published": false,
-    "public_artifact_hashes_verified": false,
+    "published": true,
+    "public_artifact_hashes_verified": true,
     "fresh_native_install": false,
     "evidence": "Two Dev microphone starts and simulated cancellation and retry checks on the same recording code. No verified first-word capture or latency benchmark. Both installers were mounted and compared."
   },
   "historical_source_snapshot": "source-snapshot-2.0.0.json",
   "source_scope": "Committed release source only; unrelated primary checkout drafts excluded. No licensing backend deployment is implied by this source pin.",
-  "website_release_version": "2.3.8",
-  "website_source_scope": "Reviewed 2.3.9 download transition retains 2.3.8 delivery."
+  "website_release_version": "2.3.9",
+  "website_source_scope": "Published 2.3.9 website and retained download routes."
 }
