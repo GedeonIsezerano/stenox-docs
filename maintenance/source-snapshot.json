@@ -1,23 +1,23 @@
 {
-  "reviewed_on": "2026-12-08",
-  "app_source_mode": "published",
-  "app_commit": "42f94bfcd6ddeb3ef95dc5e341d0b9ca1e265743",
-  "app_build_commit": "42f94bfcd6ddeb3ef95dc5e341d0b9ca1e265743",
-  "release_tooling_commit": "42f94bfcd6ddeb3ef95dc5e341d0b9ca1e265743",
-  "app_manifest_sha256": "17cd1f7923358859496402a31006ae7ac9888d95d249c8c2f16a804389c75dea",
-  "version": "2.3.8",
-  "app_source": "Cohere Transcribe 2.0 Nano supports offline dictation and file transcription on Apple Silicon.",
-  "app_build_status": "The signed installer passed notarization, stapling, Gatekeeper and Sparkle verification. Both Nano and Parakeet passed native file transcription. One user-confirmed Nano dictation inserted correctly in Codex. A separate doubled-letter report remains unresolved.",
+  "reviewed_on": "2026-12-16",
+  "app_source_mode": "candidate",
+  "app_commit": "2bc277aa98a90af77f9ea9c258093c2cdb0a25cc",
+  "app_build_commit": "2bc277aa98a90af77f9ea9c258093c2cdb0a25cc",
+  "release_tooling_commit": "2bc277aa98a90af77f9ea9c258093c2cdb0a25cc",
+  "app_manifest_sha256": "3720c6ea5939cbf973a5842218b2c54edb9434e495fab5d884640661ea6db10f",
+  "version": "2.3.9",
+  "app_source": "Cohere and local Whisper open the file recorder directly when starting Fn dictation.",
+  "app_build_status": "The signed installer passed notarization, stapling, Gatekeeper and Sparkle signature verification.",
   "keygen_commit": "335e1dc6794037b8be5f2d562ccaf485d3664a2c",
-  "website_commit": "16f1c51a44b2ad5738f62e6f34a5c044d0cb070d",
+  "website_commit": "17c8add0007b2a6becf4692fe164735513f60bf7",
   "release_acceptance": {
-    "published": true,
-    "public_artifact_hashes_verified": true,
+    "published": false,
+    "public_artifact_hashes_verified": false,
     "fresh_native_install": false,
-    "evidence": "Dev file regressions and one user-confirmed dictation. Publication was approved with a separate doubled-letter report unresolved. Synthetic shortcut injection did not establish editor delivery. The mounted DMG passed native package checks. Public full-file hashes and byte ranges matched."
+    "evidence": "Two Dev microphone starts and simulated cancellation and retry checks on the same recording code. No verified first-word capture or latency benchmark. Both installers were mounted and compared."
   },
   "historical_source_snapshot": "source-snapshot-2.0.0.json",
   "source_scope": "Committed release source only; unrelated primary checkout drafts excluded. No licensing backend deployment is implied by this source pin.",
   "website_release_version": "2.3.8",
-  "website_source_scope": "Published 2.3.8 website and retained download routes."
+  "website_source_scope": "Reviewed 2.3.9 download transition retains 2.3.8 delivery."
 }
